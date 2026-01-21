@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Events</title>
+    <link rel="stylesheet" href="events.css">
+</head>
+<body>
+    <header style="height: 200px; display: flex; align-items: center; justify-content: space-between; padding: 0 20px;">
+        <div style="display: flex; align-items: center;">
+             <img src="./assets/health-access-logo.jpeg.jpg" alt="Logo" class="logo" height="80px" width="80px" >
+            <h1 style="margin-left: 20px;">Healthcare Events</h1>
+        </div>
+        <input type="text" id="searchInput" placeholder="Search events..." onkeyup="searchEvents()"
+            style="width: 500px; height: 30px; margin-right: 90px ">
+
+        <button class="openbtn" onclick="openNav()">☰ Menu <style justify-content: space-between; style="margin-bottom: 100px;">  </style> </button>
+        
+    </header>
+
+
+    
+    
+    <div class="navbar" id="myNav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+        <div class="filter">
+            <a href="./index.html">Home</a>
+            <a href="#">All Events</a>
+            <a href="#">Free Health Camps</a>
+            <a href="#">Awareness Campaigns</a>
+            <a href="#">Senior Health Programs</a>
+        </div>
+        <div class="actions">
+            <h3>Actions</h3>
+            <a href="#">Host Event</a>
+            <a href="./login.html">Login</a>
+            <a href="./signup.html">Signup</a>
+        </div>
+    </div>
+    <div class="container">
+        <!-- Event Cards -->
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Free Health Camp</h2>
+            <p class="date">August 15, 2024</p>
+            <p class="location">Community Center, Downtown</p>
+            <p>Join us for a free health camp offering free check-ups, consultations, and health education. No prior registration required.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Awareness Campaign on Diabetes</h2>
+            <p class="date">August 22, 2024</p>
+            <p class="location">City Hall Auditorium</p>
+            <p>Participate in an informative session on diabetes management and prevention. Experts will be present to answer your questions.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Health Screening for Seniors</h2>
+            <p class="date">September 5, 2024</p>
+            <p class="location">Senior Citizens' Club</p>
+            <p>Specialized health screenings and consultations for senior citizens. Come and get checked for common age-related health issues.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Vaccine Awareness Workshop</h2>
+            <p class="date">September 10, 2024</p>
+            <p class="location">Health Clinic, Uptown</p>
+            <p>Learn about the importance of vaccinations and get answers to your questions from healthcare professionals.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Heart Health Screening</h2>
+            <p class="date">September 18, 2024</p>
+            <p class="location">Central Park Community Hall</p>
+            <p>Free heart health screenings and consultations. Early detection of heart conditions is crucial.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Mental Health Awareness Seminar</h2>
+            <p class="date">September 25, 2024</p>
+            <p class="location">Downtown Library Auditorium</p>
+            <p>Join us for a seminar on mental health awareness and strategies for maintaining mental well-being.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Nutrition and Wellness Fair</h2>
+            <p class="date">October 2, 2024</p>
+            <p class="location">City Sports Complex</p>
+            <p>Explore various booths offering information and resources on nutrition and wellness. Free samples available.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Women’s Health Check-Up</h2>
+            <p class="date">October 10, 2024</p>
+            <p class="location">Women’s Health Clinic</p>
+            <p>Comprehensive health check-ups specifically for women. Includes consultations with specialists.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Child Health and Safety Workshop</h2>
+            <p class="date">October 15, 2024</p>
+            <p class="location">Children’s Museum</p>
+            <p>Workshop focused on child health and safety, including first aid tips and preventive measures.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Fitness and Exercise Class</h2>
+            <p class="date">October 20, 2024</p>
+            <p class="location">Local Gym</p>
+            <p>Participate in a fitness class designed to promote exercise and healthy living. Suitable for all fitness levels.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+        <div class="event-card" style="background-color: #839fbe;">
+            <h2>Chronic Disease Management Seminar</h2>
+            <p class="date">October 30, 2024</p>
+            <p class="location">Community Health Center</p>
+            <p>Seminar on managing chronic diseases with expert advice and practical tips for daily management.</p>
+            <a href="#" class="button">Learn More</a>
+            <a href="#" class="join-button">Join Event</a>
+        </div>
+    </div>
+
+    <script src="events.js"></script>
+
+    
+        
+    
+        <footer>
+            <p>&copy; 2024 Your Website. All rights reserved.</p>
+        </footer>
+    
+     
+</body>
+</html>

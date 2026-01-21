@@ -1,0 +1,286 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    position: relative;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 1em;
+}
+
+.create-fundraiser,
+.fundraisers {
+    margin-bottom: 2em;
+}
+
+.create-fundraiser {
+    padding: 1em;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.create-fundraiser form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+label {
+    margin: 0.5em 0 0.2em;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 0.7em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.fundraisers {
+    padding: 1em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.fundraiser-item {
+    border: 1px solid #ddd;
+    padding: 1em;
+    margin: 0.5em;
+    border-radius: 8px;
+    background-color: #f0f8ff; /* Light blue background color */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for effect */
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: calc(100 - 1em); /* Cards are half the width of the screen, with margin adjustment */
+}
+
+.fundraiser-item:hover {
+    transform: translateY(-5px);
+}
+
+.fundraiser-item h3 {
+    margin: 0.5em 0;
+}
+
+.fundraiser-item p {
+    margin: 0.5em 0;
+}
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Positioning the button to the bottom right and increasing its size */
+button.home-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #4CAF50;
+    color: white;
+    padding: 1em 2em;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2em;
+    cursor: pointer;
+    z-index: 1000; /* Ensure the button stays above other elements */
+}
+
+button.home-button:hover {
+    background-color: #45a049;
+}
+
+/* Positioning the login button to the top right of the header */
+button.login-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: white;
+    color: black;
+    padding: 2em 1.25m;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button.login-button:hover {
+    background-color: #0015ff;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .create-fundraiser form {
+        max-width: 100%;
+    }
+    
+    button.home-button {
+        bottom: 10px;
+        right: 10px;
+        padding: 0.5em 1em;
+        font-size: 1em;
+    }
+
+    button.login-button {
+        top: 10px;
+        right: 10px;
+        padding: 0.3em 0.8em;
+        font-size: 0.9em;
+    }
+
+    header img {
+        height: 80px;
+    }
+
+    .fundraiser-item {
+        width: calc(100% - 1em); /* Make the cards wider on smaller screens */
+        margin: 0.5em auto;
+    }
+}
+
+@media (max-width: 480px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+    
+    button.home-button {
+        bottom: 5px;
+        right: 5px;
+        padding: 0.3em 0.8em;
+        font-size: 0.9em;
+    }
+
+    button.login-button {
+        top: 5px;
+        right: 5px;
+        padding: 0.3em 0.6em;
+        font-size: 0.8em;
+    }
+
+    header img {
+        height: 60px;
+    }
+
+    .fundraiser-item {
+        width: calc(100% - 1em); /* Full width on very small screens */
+        margin: 0.5em 0;
+    }
+}
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #0F67B1 0%, #0b497c 100%);
+    color: white;
+    padding: 40px 0;
+}
+.footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+.footer h3,
+.footer h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #ffcb05;
+}
+.footer p,
+.footer a {
+    color: #d1d1d1;
+    text-decoration: none;
+}
+.footer a:hover {
+    color: #ffcb05;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+.footer ul li {
+    margin-bottom: 10px;
+}
+.footer .social-links a {
+    display: inline-block;
+    /* background: #ffcb05; */
+    border:#ffcb05 solid 1px  ;
+    color: #ffcb05;
+    border-radius: 50%;
+    margin-top: 10px;
+    padding: 10px;
+    background-size: cover;
+    margin-right: 10px;
+    transition: background 0.3s;
+}
+.footer .social-links a:hover {
+    background: #d1d1d1;
+    color: #1b4d82;
+}
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 40px;
+    color: #d1d1d1;
+}
+.footer-bottom a {
+    color: #ffcb05;
+    text-decoration: none;
+}
+.footer-bottom a:hover {
+    color: white;
+}

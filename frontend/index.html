@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <link href="style.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <title>Health Access</title>
+    <style>
+        .navbar-nav .nav-link {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: rgb(33, 108, 213);
+        }
+        .navbar-nav .nav-link:hover{
+            color: black;
+        }
+        @media (max-width: 480px) {
+        #about .content {
+            padding: 10px;
+        }
+
+        #about .image img{
+            max-width: 100%;
+        }
+}
+.navbar {
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar-collapse {
+    background-color: white;
+}
+
+@media (max-width: 992px) {
+    .navbar-collapse {
+        position: absolute;
+        top: 110px;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px;
+        text-align: center;
+        width: 100%;
+    }
+}
+
+.nav-link.sign-in-button {
+                background-color:  #79a048;
+                padding: 10px 20px;
+                border-radius: 10px;
+                color: white;
+                transition: background-color 0.3s, color 0.3s;
+            }
+            .nav-link.sign-in-button:hover {
+                background-color: white;
+                color: rgb(33, 108, 213);
+                /* border: #4535C1 solid 2px; */
+                
+            }
+    </style>
+</head>
+<body>
+    <!-- Nav section starts here -->
+    <nav class="navbar navbar-expand-lg " style="background-color: white; height: 110px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="./assets/logo-removebg-preview.png" height="90px"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link me-4" href="./login.html" >NGO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-4" href="./fundraiser.html">Fundraiser</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-4" href="./events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-4" href="./help.html">Help</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link sign-in-button" href="./signup.html"
+                            style=" padding: 10px 20px; border-radius: 5px;  margin-right: 60px;" >Sign in</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+<div class="button-container">
+    <a href="./qhelp.html" class="btn">Quick Help</a>
+</div>
+<!-- Nav section ends here -->
+
+
+<!-- Carousel section starts here -->
+<div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+    <ol class="carousel-indicators">
+        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+    </ol>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="./assets/ibm01.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+                <h1>Welcome to Health: A Roadmap for Well-being</h1>
+            </div>
+        </div>
+        <div class="carousel-item ">
+            <img src="./assets/ibm8.avif" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+                <h1>Welcome to Health: A Roadmap for Well-being</h1>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="./assets/ibm3.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+                <h1>Welcome to Health: A Roadmap for Well-being</h1>
+            </div>
+        </div>
+    </div>
+    <a class="carousel-control-prev" href="#carouselExampleIndicators" data-slide-to="1" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+    </a>
+    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+    </a>
+</div>
+<!-- Carousel ends here -->
+
+
+
+<!-- Chatbot starts here -->
+<div id="chatbotIcon">
+    <i class="fas fa-comments"></i>
+</div>
+
+<!-- Chatbot Modal -->
+<div id="chatbotModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="chatbox">
+            <div class="chatbox-header">
+                Chatbot
+            </div>
+            <div class="messages" id="messages"></div>
+            <div class="input-group">
+                <input type="text" id="userInput" placeholder="Type a message">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- chatbot ends here -->
+
+
+
+
+
+<!--  about starts here-->
+<section>
+    <section id="about" class="about">
+        <h2 class="heading">About Us</h2>
+        <div class="row-1">
+            <div class="image">
+                <img src="./assets/ibm10-removebg-preview.png" alt="about img">
+            </div>
+            <div class="content">
+                <p>Access to Healthcare.</p>
+                <p>
+                
+                At Integrating Health, our goal is to enhance the quality of life for individuals seeking better health and well-being.
+                We are dedicated to bridging gaps in healthcare by collaborating with NGOs, hospitals, and community members
+                to provide support and resources for those in need.
+                Our platform offers valuable information, practical guidance, and a network of help to empower you on your journey to
+                holistic health.
+                Together, we strive to make well-being accessible and achievable for everyone.
+</p>
+        </div>
+        </div>
+    </section>
+    <!-- about ends  here -->
+
+
+    <!-- Services section start here -->
+<section id="Services">
+    
+    <div class="services">
+        <div class="service-card">
+            <div class="icon">
+                <img src="./assets/servicelogo1.png" alt="logoimg1">
+            </div>
+            <h3 >Doctors</h3>
+            <p >25+</p>
+        </div>
+        <div class="service-card">
+            <div class="icon">
+                <img src="./assets/servicelogo2.png" alt="logoimg2" style="width: 200px;">
+            </div>
+            <h3>NGOs</h3>
+            <p >10+</p>
+        </div>
+        <div class="service-card">
+            <div class="icon">
+                <img src="./assets/servicelogo3.png" alt="logoimg3" >
+            </div>
+            <h3>Fundraiser</h3>
+            <p>20+</p>
+        </div>
+        <div class="service-card">
+            <div class="icon">
+                <img src="./assets/servicelogo4.png" alt="logoimg4" >
+            </div>
+            <h3>beneficiary</h3>
+            <p>50+</p>
+        </div>
+    </div>
+    </section>
+    <!-- Services section end here -->
+
+
+<!-- review form starts here -->
+<section class="reviewouter">
+    <section class="review-form-section">
+        <h2>Submit Your <span>Review</span></h2>
+        <form action="#" method="post" class="review-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="rating">Rating:</label>
+                <select id="rating" name="rating" required>
+                    <option class="star" value="5">★★★★★</option>
+                    <option class="star" value="4">★★★★☆</option>
+                    <option class="star" value="3">★★★☆☆</option>
+                    <option class="star" value="2">★★☆☆☆</option>
+                    <option class="star" value="1">★☆☆☆☆</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="review">Review:</label>
+                <textarea id="review" name="review" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Submit Review</button>
+        </form>
+    </section>
+    </section>
+</section>
+<!-- review section ends here -->
+
+
+
+
+<section id="Testimonials">
+<h2> Testimonials</h2>
+    <div class="Testimonials">
+        
+        <div class="Testimonials-card">
+            <!-- <div class="icon">
+                <h2>Hello</h2>
+            </div> -->
+            
+            <p> 
+            Health Access Platform has been a blessing for me. As someone juggling work and family,
+            I found the platform's practical tips and guidance invaluable.</p>
+            <hr />
+            <h3>Anjali Sharma</h3>
+        </div>
+        <div class="Testimonials-card">
+            <!-- <div class="icon">
+                <h2>Hello</h2>
+            </div> -->
+            
+            <p>I discovered Health Access Platform when I was looking for natural ways to manage my diabetes.
+            The website offers a wealth of information on diet, exercise, and mental health. </p>
+            <hr />
+            <h3> Rajesh Kumar</h3>
+        </div>
+        <div class="Testimonials-card">
+            <!-- <div class="icon">
+                <h2>Hello</h2>
+            </div> -->
+            
+            <p>As a busy working mother, finding time for self-care is challenging. Health Access Platform provided me with
+            the motivation and resources I needed to prioritize my well-being. </p>
+            <hr />
+            <h3> Priya Nair</h3>
+        </div>
+        
+    </div>
+</section>
+
+
+
+<!-- footer starts here -->
+<section class="footer">
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>Health Access</h3>
+                    <p>
+                        Narhe , Pune <br>
+                        Pin code : 411041 <br><br>
+                        <strong>Phone:</strong> 9999999999<br>
+                        <strong>Email:</strong> healthaccess@gmail.com<br>
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+    
+                <div class="footer-column">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="./qhelp.html">Quick help</a></li>
+                        <li><a href="./help.html">Help</a></li>
+                        <li><a href="./ngo-home.html">NGOs</a></li>
+                        <li><a href="./fundraiser.html">Fundraiser</a></li>
+                        <li><a href="./events.html">Events</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Connecting people</a></li>
+                        <li><a href="#">Connecting NGOs</a></li>
+                        <li><a href="#">Helping people</a></li>
+                        <li><a href="#">Creating Awareness</a></li>
+                        <li><a href="#"></a></li>
+                    </ul>
+                </div>
+    
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Copyright <strong>Health Access</strong>. All Rights Reserved</p>
+        </div>
+    </footer>
+</section>
+<!-- Footer ends here -->
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

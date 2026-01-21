@@ -1,0 +1,475 @@
+/* CSS for the Healthcare Foundation Website */
+
+/* Reset some basic elements for consistency */
+body, h1, h2, h3, h4, h5, h6, p, ul, li, a, img {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 100px;
+    width: 120px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-left: 20px;
+}
+
+.search-bar {
+    flex-grow: 1;
+    margin: 0 20px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+main {
+    padding: 20px;
+}
+
+/* NGO Profile Section */
+.ngo-profile {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.ngo-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    height: 10SS0px;
+}
+
+.ngo-logo {
+    height: 80px;
+    margin-right: 20px;
+}
+
+.ngo-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.ngo-info div {
+    flex-basis: 48%;
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.action-button {
+    flex-grow: 1;
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.action-button:last-child {
+    margin-right: 0;
+}
+
+/* Messages Pop-Up */
+.messages-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1001;
+}
+
+.messages-popup-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+}
+
+.close-button {
+    align-self: flex-end;
+    font-size: 24px;
+    color: red;
+    cursor: pointer;
+}
+
+.messages-popup-inner {
+    display: flex;
+}
+
+.contacts-list {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.contacts-list ul {
+    list-style-type: none;
+}
+
+.contacts-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.contacts-list li:hover {
+    background-color: #f1f1f1;
+}
+
+.chat-area {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-box {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+}
+
+.chat-box h4 {
+    margin-bottom: 10px;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    padding-right: 10px;
+}
+
+.message-input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.send-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* NGO in Action Section */
+.ngo-in-action {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.ngo-in-action h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.photo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-item {
+    flex-basis: calc(33.333% - 20px);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 300px;
+    width: 900px;
+    display: block;
+    align-items: center;
+}
+
+/* Container for the NGO images */
+#ngo-action {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* Adjust as needed */
+}
+
+/* Each image should initially be invisible */
+.image-fade {
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    width: 100%; /* Adjust width as needed */
+    height: 300px;
+    max-width: 600px; /* Adjust max-width as needed */
+}
+
+/* Make images visible */
+.image-fade.visible {
+    opacity: 1;
+}
+
+
+/* Patient Requests Section */
+.patient-requests {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.patient-requests h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.patient-requests table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.patient-requests th, .patient-requests td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Style for the dropdown box */
+.dropdown {
+    display: none; /* Hidden by default */
+    position: left; /* Positioned relative to the table cell */
+    background-color: #f9f9f9; /* Background color */
+    border: 1px solid #ddd; /* Border */
+    padding: 10px; /* Padding */
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); /* Shadow effect */
+    z-index: 1; /* Ensures dropdown is on top */
+  }
+  
+  /* Style for showing the dropdown box */
+  .show {
+    display: block; /* Shows the dropdown */
+  }
+
+
+.approve-button, .deny-button {
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.approve-button {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.deny-button {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+
+/* Popup container */
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 10%;
+    top: 10%;
+    width: 80%;
+    height: 80%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    text-align: left;
+}
+
+/* Popup content */
+.popup-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 90%;
+    height: 90%;
+    overflow-y: auto;
+}
+
+/* Close button */
+.close {
+    color: red;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Section headings */
+#requests-section h3, #connections-section h3 {
+    margin-top: 20px;
+}
+
+/* NGO list items */
+#requests-list li, #connections-list li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.approve-btn, .deny-btn {
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.approve-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.deny-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #0F67B1 0%, #0b497c 100%);
+    color: white;
+    padding: 40px 0;
+}
+.footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+.footer h3,
+.footer h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #ffcb05;
+}
+.footer p,
+.footer a {
+    color: #d1d1d1;
+    text-decoration: none;
+}
+.footer a:hover {
+    color: #ffcb05;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+.footer ul li {
+    margin-bottom: 10px;
+}
+.footer .social-links a {
+    display: inline-block;
+    /* background: #ffcb05; */
+    border:#ffcb05 solid 1px  ;
+    color: #ffcb05;
+    border-radius: 50%;
+    margin-top: 10px;
+    padding: 10px;
+    background-size: cover;
+    margin-right: 10px;
+    transition: background 0.3s;
+}
+.footer .social-links a:hover {
+    background: #d1d1d1;
+    color: #1b4d82;
+}
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 40px;
+    color: #d1d1d1;
+}
+.footer-bottom a {
+    color: #ffcb05;
+    text-decoration: none;
+}
+.footer-bottom a:hover {
+    color: white;
+}

@@ -1,0 +1,168 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #e9ecef;
+    color: #495057;
+    
+}
+
+#chatbotIcon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+#chatbotIcon:hover {
+    background-color: #0056b3;
+}
+
+#chatbotIcon i {
+    font-size: 40px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    padding-top: 60px;
+    font-size: 20px;
+    padding-bottom: 100px ;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.modal-content {
+    position: relative;
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 60px;
+    padding-bottom: 80px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 900px;
+    max-height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    overflow-y: auto;
+    max-height: calc(100% - 40px);
+}
+
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.chatbox {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #ced4da;
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+}
+
+
+.chatbox-header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.2em;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 35px;
+    border-bottom: 1px solid #ced4da;
+}
+#userInput{
+    margin-right: 10px;
+    border-radius: 10px;
+}
+
+.input-group {
+    display: flex;
+    border-top: 1px solid #ced4da;
+    background: #f8f9fa;
+    padding: 50px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 4px 0 0 4px;
+    font-size: 1em;
+}
+
+.input-group button {
+    padding: 25px;
+    border: 1px solid #ced4da;
+    background-color: #007bff;
+    color: white;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    border-radius: 10px;
+    
+    
+}
+
+.input-group button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

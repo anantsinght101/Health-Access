@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Foundation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Additional inline style for header adjustment */
+        h1 {
+            margin-left: 20px; /* Move heading to the right by 2 spaces */
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        
+        <div class="header-container">
+
+            <img src="./assets/health-access-logo.jpeg.jpg" alt="Your Logo" class="logo">
+            <button style="background-color: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin-left: auto;" onclick="window.location.href='index.html'">Home</button>
+            <h1>Health Access</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Find Patients">
+            </div>
+            <button class="login-button">Messages</button>
+        </div>
+    </header>
+    
+    <!-- Main Content Section -->
+    <main>
+        <section class="ngo-profile">
+            <div class="ngo-header">
+                <img src="./assets/found-logo.png" alt="Foundation Logo" class="ngo-logo">
+                <h2>CanCare NGO </h2>
+            </div>
+            <div class="ngo-info">
+                <div class="funds-raised">
+                    <h3>Funds Raised</h3>
+                    <p>Rs. 5,94,000</p> <!-- Example amount, replace with actual data -->
+                </div>
+                <div class="donations">
+                    <h3>Donations</h3>
+                    <p>200 Donations</p> <!-- Example amount, replace with actual data -->
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="#ngo-in-action" class="action-button">Our NGO in Action</a>
+                <a href="#patient-requests" class="action-button">Patient Requests</a>
+                <a href="fundraiserhome.html" class="action-button">Fundraiser Approval</a>
+                <a href="#" id="ngo-requests-button" class="action-button">NGO Requests</a>
+            </div>
+        </section>
+
+<!-- Messages Pop-Up -->
+<div id="messages-popup" class="messages-popup">
+    <div class="messages-popup-content">
+        <span class="close-button">&times;</span>
+        <div class="messages-popup-inner">
+            <div class="contacts-list">
+                <h3>Contacts</h3>
+                <ul>
+                    <li data-chat="chat1">John Doe (Patient)</li>
+                    <li data-chat="chat2">Jane Smith (Patient)</li>
+                    <li data-chat="chat3">Robert Brown (Patient)</li>
+                    <li data-chat="chat4">NGO A</li>
+                    <li data-chat="chat5">NGO B</li>
+                </ul>
+            </div>
+            <div class="chat-area">
+                <div id="chat1" class="chat-box hidden">
+                    <h4>Chat with John Doe</h4>
+                    <div class="chat-messages">
+                        <p><strong>John Doe:</strong> Hello! How can I help you today?</p>
+                        <p><strong>You:</strong> I need assistance with my health request.</p>
+                        <p><strong>John Doe:</strong> Sure, I’m here to help!</p>
+                    </div>
+                    <textarea placeholder="Type a message..." class="message-input"></textarea>
+                    <button class="send-button">Send</button>
+                </div>
+                <div id="chat2" class="chat-box hidden">
+                    <h4>Chat with Jane Smith</h4>
+                    <div class="chat-messages">
+                        <p><strong>Jane Smith:</strong> I’m here to assist you.</p>
+                        <p><strong>You:</strong> Thank you for your support.</p>
+                        <p><strong>Jane Smith:</strong> You’re welcome. How can I assist you further?</p>
+                    </div>
+                    <textarea placeholder="Type a message..." class="message-input"></textarea>
+                    <button class="send-button">Send</button>
+                </div>
+                <div id="chat3" class="chat-box hidden">
+                    <h4>Chat with Robert Brown</h4>
+                    <div class="chat-messages">
+                        <p><strong>Robert Brown:</strong> Do you need help with something specific?</p>
+                        <p><strong>You:</strong> Yes, I have a few questions about the procedure.</p>
+                        <p><strong>Robert Brown:</strong> Please go ahead with your questions.</p>
+                    </div>
+                    <textarea placeholder="Type a message..." class="message-input"></textarea>
+                    <button class="send-button">Send</button>
+                </div>
+                <div id="chat4" class="chat-box hidden">
+                    <h4>Chat with NGO A</h4>
+                    <div class="chat-messages">
+                        <p><strong>NGO A:</strong> We have received your request.</p>
+                        <p><strong>You:</strong> Thank you for confirming.</p>
+                        <p><strong>NGO A:</strong> We will process it shortly.</p>
+                    </div>
+                    <textarea placeholder="Type a message..." class="message-input"></textarea>
+                    <button class="send-button">Send</button>
+                </div>
+                <div id="chat5" class="chat-box hidden">
+                    <h4>Chat with NGO B</h4>
+                    <div class="chat-messages">
+                        <p><strong>NGO B:</strong> Please provide more details about your issue.</p>
+                        <p><strong>You:</strong> I’ll send the details shortly.</p>
+                        <p><strong>NGO B:</strong> Looking forward to receiving them.</p>
+                    </div>
+                    <textarea placeholder="Type a message..." class="message-input"></textarea>
+                    <button class="send-button">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+        <!-- NGO in Action Section -->
+        <section id="ngo-in-action" class="ngo-in-action">
+            <h2>Our NGO in Action</h2>
+            <div class="photo-grid">
+                <div class="photo-item"><img src="./assets/ngo-act7.jpg" alt="NGO Action 1" class="image-fade"></div>
+                <div class="photo-item"><img src="./assets/ngo-act2.jpg" alt="NGO Action 2" class="image-fade"></div>
+                <div class="photo-item"><img src="./assets/ngo-act5.jpg" alt="NGO Action 3" class="image-fade"></div>
+                <div class="photo-item"><img src="./assets/ngo-act4.jpg" alt="NGO Action 4" class="image-fade"></div>
+                <div class="photo-item"><img src="./assets/ngo-act8.jpeg.jpg" alt="NGO Action 5" class="image-fade"></div>
+                <div class="photo-item"><img src="./assets/ngo-act6.jpg" alt="NGO Action 6" class="image-fade"></div>
+            </div>
+        </section>
+
+        <!-- Patient Requests Section -->
+        <section id="patient-requests" class="patient-requests">
+            <h2>Patient Requests</h2>
+            <table id="patient-requests">
+                <thead>
+                  <tr>
+                    <th>Serial No.</th>
+                    <th>Name</th>
+                    <th>Disease</th>
+                    <th>Location</th>
+                    <th>Contact</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td class="patient-name" onclick="toggleDropdown('patient-1-details')">Ravi Kumar</td>
+                    <td>Flu</td>
+                    <td>Delhi</td>
+                    <td>987-654-3210</td>
+                    <td>
+                        <button class="approve-btn">Approve Request</button>
+                        <button class="deny-btn">Deny Request</button>
+                    </td>
+                    <td>
+                      <div id="patient-1-details" class="dropdown">
+                        <p>Disease Detected: 01-05-2024</p>
+                        <p>Age of Patient: 32 years</p>
+                        <p>Financial Status: Under 3 LPA</p>
+                        <p>Address: 123 Ashoka Road, Central Delhi, Delhi, India</p>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td class="patient-name" onclick="toggleDropdown('patient-2-details')">Sneha Patel</td>
+                    <td>Diabetes</td>
+                    <td>Mumbai</td>
+                    <td>876-543-2109</td>
+                    <td>
+                        <button class="approve-btn">Approve Request</button>
+                        <button class="deny-btn">Deny Request</button>
+                    </td>
+                    <td>
+                      <div id="patient-2-details" class="dropdown">
+                        <p>Disease Detected: 15-04-2024</p>
+                        <p>Age of Patient: 45 years</p>
+                        <p>Financial Status: Under 5 LPA</p>
+                        <p>Address: 456 Marine Drive, South Mumbai, Mumbai, India</p>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td class="patient-name" onclick="toggleDropdown('patient-3-details')">Amit Sharma</td>
+                    <td>Cancer</td>
+                    <td>Bengaluru</td>
+                    <td>765-432-1098</td>
+                    <td>
+                        <button class="approve-btn">Approve Request</button>
+                        <button class="deny-btn">Deny Request</button>
+                    </td>
+                    <td>
+                      <div id="patient-3-details" class="dropdown">
+                        <p>Disease Detected: 23-03-2024</p>
+                        <p>Age of Patient: 50 years</p>
+                        <p>Financial Status: Under 7 LPA</p>
+                        <p>Address: 789 Brigade Road, Bangalore, Bengaluru, India</p>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td class="patient-name" onclick="toggleDropdown('patient-4-details')">Neha Gupta</td>
+                    <td>Hypertension</td>
+                    <td>Kolkata</td>
+                    <td>654-321-0987</td>
+                    <td>
+                        <button class="approve-btn">Approve Request</button>
+                        <button class="deny-btn">Deny Request</button>
+                    </td>
+                    <td>
+                      <div id="patient-4-details" class="dropdown">
+                        <p>Disease Detected: 10-06-2024</p>
+                        <p>Age of Patient: 55 years</p>
+                        <p>Financial Status: Under 4 LPA</p>
+                        <p>Address: 101 Park Street, Central Kolkata, Kolkata, India</p>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td class="patient-name" onclick="toggleDropdown('patient-5-details')">Rajesh Singh</td>
+                    <td>Asthma</td>
+                    <td>Chennai</td>
+                    <td>543-210-9876</td>
+                    <td>
+                        <button class="approve-btn">Approve Request</button>
+                        <button class="deny-btn">Deny Request</button>
+                    </td>
+                    <td>
+                      <div id="patient-5-details" class="dropdown">
+                        <p>Disease Detected: 17-02-2024</p>
+                        <p>Age of Patient: 40 years</p>
+                        <p>Financial Status: Under 6 LPA</p>
+                        <p>Address: 202 Marina Beach Road, Chennai, Tamil Nadu, India</p>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>              
+        </section>
+
+        <!-- Fundraiser Approval Section -->
+        <section id="fundraiser-approval" class="fundraiser-approval">
+            <!-- Add content for Fundraiser Approval section -->
+        </section>
+
+        <!-- NGO Requests Section -->
+        <section id="ngo-requests" class="ngo-requests">
+            <h2></h2>
+            <div id="ngo-requests-popup" class="popup">
+                <div class="popup-content">
+                    <span class="close">&times;</span>
+                    <h2>NGO Requests</h2>
+                    <div id="requests-section">
+                        <h3>Requests</h3>
+                        <ul id="requests-list">
+                            <li>
+                                <a href="https://cancer.org.in/" target="_blank">Cancer Patients Aid Association</a>
+                                <button class="approve-btn">Approve</button>
+                                <button class="deny-btn">Deny</button>
+                            </li>
+                            <li>
+                                <a href="https://www.shrc.org.in/overview.php" target="_blank">Sanjivani Health Relief Committee</a>
+                                <button class="approve-btn">Approve</button>
+                                <button class="deny-btn">Deny</button>
+                            </li>
+                            <li>
+                                <a href="https://www.copewithcancer.org/" target="_blank">Cope With Cancer</a>
+                                <button class="approve-btn">Approve</button>
+                                <button class="deny-btn">Deny</button>
+                            </li>
+                            <li>
+                                <a href="https://www.smilefoundationindia.org/health/" target="_blank">Smile Foundation</a>
+                                <button class="approve-btn">Approve</button>
+                                <button class="deny-btn">Deny</button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="connections-section">
+                        <h3>Connections</h3>
+                        <ul id="connections-list">
+                            <!-- Approved NGOs will appear here -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+<!-- footer starts here -->
+<section class="footer">
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>Health Access</h3>
+                    <p>
+                        Narhe , Pune <br>
+                        Pin code : 411041 <br><br>
+                        <strong>Phone:</strong> 9999999999<br>
+                        <strong>Email:</strong> healthaccess@gmail.com<br>
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+    
+                <div class="footer-column">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="./quickhelp.html">Quick help</a></li>
+                        <li><a href="./help.html">Help</a></li>
+                        <li><a href="./ngo-home.html">NGOs</a></li>
+                        <li><a href="./fundraiser.html">Fundraiser</a></li>
+                        <li><a href="./events.html">Events</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Connecting people</a></li>
+                        <li><a href="#">Connecting NGOs</a></li>
+                        <li><a href="#">Helping people</a></li>
+                        <li><a href="#">Creating Awareness</a></li>
+                        <li><a href="#"></a></li>
+                    </ul>
+                </div>
+    
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Copyright <strong>Health Access</strong>. All Rights Reserved</p>
+        </div>
+    </footer>
+</section>
+<!-- Footer ends here -->
+
+    <script>
+
+document.addEventListener('DOMContentLoaded', () => {
+    const images = document.querySelectorAll('.image-fade');
+    const groupSize = 3; // Number of images to reveal at once
+    let revealedGroups = 0; // Counter to keep track of revealed groups
+
+    const revealImages = () => {
+        const windowHeight = window.innerHeight;
+        images.forEach((img, index) => {
+            const imgTop = img.getBoundingClientRect().top;
+            if (imgTop < windowHeight - 150) {
+                // Determine group to reveal
+                const groupIndex = Math.floor(index / groupSize);
+                if (groupIndex > revealedGroups) {
+                    // Reveal the current group
+                    for (let i = revealedGroups * groupSize; i < (groupIndex + 1) * groupSize; i++) {
+                        if (images[i]) {
+                            images[i].classList.add('visible');
+                        }
+                    }
+                    revealedGroups = groupIndex;
+                }
+            }
+        });
+    };
+
+    // Initial check
+    revealImages();
+
+    // Check on scroll
+    window.addEventListener('scroll', revealImages);
+});
+
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const closeButton = document.querySelector(".close-button");
+            const messagesPopup = document.getElementById("messages-popup");
+            const loginButton = document.querySelector(".login-button");
+            const contacts = document.querySelectorAll(".contacts-list li");
+            const chatBoxes = document.querySelectorAll(".chat-box");
+
+            closeButton.addEventListener("click", () => {
+                messagesPopup.style.display = "none";
+            });
+
+            loginButton.addEventListener("click", () => {
+                messagesPopup.style.display = "flex";
+            });
+
+            contacts.forEach(contact => {
+                contact.addEventListener("click", () => {
+                    const chatId = contact.getAttribute("data-chat");
+                    chatBoxes.forEach(box => {
+                        box.style.display = "none";
+                    });
+                    document.getElementById(chatId).style.display = "flex";
+                });
+            });
+
+            // Smooth scrolling for action buttons
+            const ngoInActionButton = document.getElementById('ngo-in-action-button');
+            const patientRequestsButton = document.getElementById('patient-requests-button');
+
+            ngoInActionButton.addEventListener('click', () => {
+                document.getElementById('ngo-in-action').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            patientRequestsButton.addEventListener('click', () => {
+                document.getElementById('patient-requests').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+        // Existing messages pop-up code
+        // JavaScript to handle the NGO Requests pop-up
+document.addEventListener('DOMContentLoaded', function () {
+    const ngoRequestsButton = document.getElementById('ngo-requests-button');
+    const ngoRequestsPopup = document.getElementById('ngo-requests-popup');
+    const closeBtn = ngoRequestsPopup.querySelector('.close');
+    
+    // Show the popup when the button is clicked
+    ngoRequestsButton.addEventListener('click', function (event) {
+        event.preventDefault(); // Prevent the default anchor behavior
+        ngoRequestsPopup.style.display = 'block';
+    });
+
+    // Close the popup when the close button is clicked
+    closeBtn.addEventListener('click', function () {
+        ngoRequestsPopup.style.display = 'none';
+    });
+});
+
+
+// New NGO Requests pop-up code
+document.addEventListener('DOMContentLoaded', function () {
+    const ngoRequestsButton = document.getElementById('ngo-requests-button');
+    const ngoRequestsPopup = document.getElementById('ngo-requests-popup');
+    const closeBtn = document.querySelector('.close');
+    const approveButtons = document.querySelectorAll('.approve-btn');
+    const denyButtons = document.querySelectorAll('.deny-btn');
+    const requestsList = document.getElementById('requests-list');
+    const connectionsList = document.getElementById('connections-list');
+
+    // Show the popup when the button is clicked
+    ngoRequestsButton.addEventListener('click', function () {
+        ngoRequestsPopup.style.display = 'block';
+    });
+
+    // Close the popup when the close button is clicked
+    closeBtn.addEventListener('click', function () {
+        ngoRequestsPopup.style.display = 'none';
+    });
+
+    // Move NGO to connections when approved
+    approveButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            const ngoItem = button.parentElement;
+            const ngoLink = ngoItem.querySelector('a').outerHTML;
+            const newItem = document.createElement('li');
+            newItem.innerHTML = ngoLink;
+            connectionsList.appendChild(newItem);
+            ngoItem.remove();
+        });
+    });
+
+    // Remove NGO when denied
+    denyButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            const ngoItem = button.parentElement;
+            ngoItem.remove();
+        });
+    });
+});
+function toggleDropdown(id) {
+  var dropdown = document.getElementById(id);
+  if (dropdown.classList.contains('show')) {
+    dropdown.classList.remove('show');
+  } else {
+    // Close any other open dropdowns
+    var allDropdowns = document.querySelectorAll('.dropdown');
+    allDropdowns.forEach(function(d) {
+      d.classList.remove('show');
+    });
+
+    dropdown.classList.add('show');
+  }
+}
+
+    </script>
+</body>
+</html>
